@@ -161,6 +161,5 @@ perfection, we can catch excellence."*
 
 <p><b>"A Data Scientist is someone who is better at statistics than any software Engineer and better at Software Engineering than any statistican"</b>
 </p>
-
 </div>
 
